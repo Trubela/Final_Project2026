@@ -94,3 +94,25 @@ body {
   bottom: 1.25em;
   z-index: 30;
 }
+
+/* Changes specific for the about.html */
+.about-page main .section .title {
+  color: #4f8a3b;
+}
+
+.about-page main .section p {
+  color: #000000;
+  margin-bottom: 1em;
+}
+
+.about-page .shop-card {
+  background-color: #15171b;
+}
+
+.about-page main .section .shop-card p {
+  color: white;
+}
+
+.about-page .about-bottom {
+  background-color: #e8f2e3;
+}
