@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse sustainable local shops in Fredericton: cafés, thrift stores, markets, refill stations, repair and bakeries.">
+  <title>Green Fredericton | Shops</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .info-tile { transition: transform .15s; }
+    .info-tile:hover { transform: translateY(-3px); }
+  </style>
+</head>
+<body id="top" class="shops-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <nav class="navbar is-success" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item" href="index.html">
+          <span class="has-text-weight-bold">🌿 Green Fredericton</span>
+        </a>
+        <a class="navbar-burger" href="#mainNav" role="button" aria-label="Menu" data-target="mainNav">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="mainNav" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Home</a>
+          <a class="navbar-item is-active" href="shops.html">Shops</a>
+          <a class="navbar-item" href="about.html">About</a>
+          <a class="navbar-item" href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <section class="hero is-success is-small">
+      <div class="hero-body">
+        <div class="container">
+          <h1 class="title is-2">Local green shops</h1>
+          <p class="subtitle">Cafés, thrift stores, markets and more, all working toward a greener Fredericton.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="columns">
+
+         
+          <div class="column is-4-tablet is-3-desktop">
+            <aside class="sticky-side">
+              <div class="box info-tile">
+                <p class="menu-label">Filter by category</p>
+                <ul class="menu-list">
+                  <li><a href="#" id="filter-all">All shops</a></li>
+                  <li><a href="#" id="filter-cafe">☕ Cafés</a></li>
+                  <li><a href="#" id="filter-thrift">👕 Thrift</a></li>
+                  <li><a href="#" id="filter-market">🥕 Markets</a></li>
+                  <li><a href="#" id="filter-refill">🧴 Refill</a></li>
+                  <li><a href="#" id="filter-repair">🔧 Repair</a></li>
+                  <li><a href="#" id="filter-bakery">🥖 Bakeries</a></li>
+                </ul>
+              </div>
+              <div class="box has-background-success-light info-tile">
+                <p class="is-size-3">🏪</p>
+                <p class="has-text-weight-bold">Own a green business?</p>
+                <p class="is-size-7 mb-3">Get your shop listed in the directory.</p>
+                <a class="button is-success is-small" href="contact.html">Get listed</a>
+              </div>
+            </aside>
+          </div>
+
+          <!-- Shop cards -->
+          <div class="column">
+            <div class="columns is-multiline">
+              <div class="column is-12-mobile is-6-tablet shop cafe">
+                <div class="card shop-card">
+                  <div class="card-content">
+                    <div class="media">
+                      <div class="media-left"><div class="shop-logo logo-cafe" aria-hidden="true">RR</div></div>
+                      <div class="media-content">
+                        <h2 class="title is-5 mb-1">Riverbend Roasters</h2>
+                        <span class="tag is-success is-light">Café</span>
+                      </div>
+                    </div>
+                    <p class="mt-3">Fair-trade coffee with compostable cups and a discount if you bring your own mug.</p>
+                    <a href="#" id="riverbend-btn" class="button is-success is-small mt-3">View details</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="column is-12-mobile is-6-tablet shop thrift">
+                <div class="card shop-card">
+                  <div class="card-content">
+                    <div class="media">
+                      <div class="media-left"><div class="shop-logo logo-thrift" aria-hidden="true">SS</div></div>
+                      <div class="media-content">
+                        <h2 class="title is-5 mb-1">Second Spin Thrift</h2>
+                        <span class="tag is-success is-light">Thrift</span>
+                      </div>
+                    </div>
+                    <p class="mt-3">Secondhand clothing and housewares, with proceeds going to local charities.</p>
+                    <a href="#" id="secondspin-btn" class="button is-success is-small mt-3">View details</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="column is-12-mobile is-6-tablet shop market">
+                <div class="card shop-card">
+                  <div class="card-content">
+                    <div class="media">
+                      <div class="media-left"><div class="shop-logo logo-market" aria-hidden="true">HG</div></div>
+                      <div class="media-content">
+                        <h2 class="title is-5 mb-1">Hillside Greens</h2>
+                        <span class="tag is-success is-light">Market</span>
+                      </div>
+                    </div>
+                    <p class="mt-3">Seasonal produce and pantry goods from farms within 100 km.</p>
+                    <a href="#" id="hillside-btn" class="button is-success is-small mt-3">View details</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="column is-12-mobile is-6-tablet shop refill">
+                <div class="card shop-card">
+                  <div class="card-content">
+                    <div class="media">
+                      <div class="media-left"><div class="shop-logo logo-refill" aria-hidden="true">RS</div></div>
+                      <div class="media-content">
+                        <h2 class="title is-5 mb-1">The Refill Station</h2>
+                        <span class="tag is-success is-light">Refill</span>
+                      </div>
+                    </div>
+                    <p class="mt-3">Bring your own container for bulk soap, grains and cleaning supplies.</p>
+                    <a href="#" id="refill-btn" class="button is-success is-small mt-3">View details</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="column is-12-mobile is-6-tablet shop repair">
+                <div class="card shop-card">
+                  <div class="card-content">
+                    <div class="media">
+                      <div class="media-left"><div class="shop-logo logo-repair" aria-hidden="true">M&amp;M</div></div>
+                      <div class="media-content">
+                        <h2 class="title is-5 mb-1">Maple &amp; Mend</h2>
+                        <span class="tag is-success is-light">Repair</span>
+                      </div>
+                    </div>
+                    <p class="mt-3">Clothing repair and tailoring that keeps your favourite pieces out of the landfill.</p>
+                    <a href="#" id="maple-btn" class="button is-success is-small mt-3">View details</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="column is-12-mobile is-6-tablet shop bakery">
+                <div class="card shop-card">
+                  <div class="card-content">
+                    <div class="media">
+                      <div class="media-left"><div class="shop-logo logo-bakery" aria-hidden="true">CL</div></div>
+                      <div class="media-content">
+                        <h2 class="title is-5 mb-1">Cedar Loaf Bakery</h2>
+                        <span class="tag is-success is-light">Bakery</span>
+                      </div>
+                    </div>
+                    <p class="mt-3">Small-batch bread made with local flour and delivered in reusable bags.</p>
+                    <a href="#" id="cedar-btn" class="button is-success is-small mt-3">View details</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="title is-3 has-text-centered">Shop hours at a glance</h2>
+        <div class="table-container">
+          <table class="table is-fullwidth is-striped is-hoverable">
+            <caption class="is-sr-only">Opening hours and category of each listed shop</caption>
+            <thead>
+              <tr>
+                <th scope="col">Shop</th>
+                <th scope="col">Category</th>
+                <th scope="col">Weekdays</th>
+                <th scope="col">Weekends</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Riverbend Roasters</th><td>Café</td><td>7:00 AM – 5:00 PM</td><td>8:00 AM – 4:00 PM</td></tr>
+              <tr><th scope="row">Second Spin Thrift</th><td>Thrift</td><td>10:00 AM – 6:00 PM</td><td>10:00 AM – 5:00 PM</td></tr>
+              <tr><th scope="row">Hillside Greens</th><td>Market</td><td>9:00 AM – 6:00 PM</td><td>9:00 AM – 3:00 PM</td></tr>
+              <tr><th scope="row">The Refill Station</th><td>Refill</td><td>10:00 AM – 6:00 PM</td><td>11:00 AM – 4:00 PM</td></tr>
+              <tr><th scope="row">Maple &amp; Mend</th><td>Repair</td><td>9:00 AM – 5:00 PM</td><td>Closed</td></tr>
+              <tr><th scope="row">Cedar Loaf Bakery</th><td>Bakery</td><td>7:00 AM – 3:00 PM</td><td>8:00 AM – 2:00 PM</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="is-size-7 has-text-grey has-text-centered">Placeholder hours: replace with each shop's real hours.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="is-hidden">
+    <div id="riverbend-info">
+      <p><strong>Address:</strong> 123 Queen Street, Fredericton</p>
+      <p><strong>Hours:</strong> Mon–Fri 7–5, Sat–Sun 8–4</p>
+      <p class="mt-3">Fair-trade, shade-grown beans roasted in small batches. Compostable cups and a discount for reusable mugs.</p>
+      <p class="review-quote mt-3">“Best coffee in town, and I love that they care about waste.”</p>
+    </div>
+    <div id="secondspin-info">
+      <p><strong>Address:</strong> 45 King Street, Fredericton</p>
+      <p><strong>Hours:</strong> Mon–Fri 10–6, Sat–Sun 10–5</p>
+      <p class="mt-3">Donated clothing and housewares at low prices. Proceeds support local charities.</p>
+      <p class="review-quote mt-3">“I found a winter coat for a fraction of the price.”</p>
+    </div>
+    <div id="hillside-info">
+      <p><strong>Address:</strong> 8 Hillside Road, Fredericton</p>
+      <p><strong>Hours:</strong> Mon–Fri 9–6, Sat–Sun 9–3</p>
+      <p class="mt-3">Seasonal vegetables, fruit and pantry goods from farms within 100 km.</p>
+      <p class="review-quote mt-3">“Everything tastes fresher and I know where it comes from.”</p>
+    </div>
+    <div id="refill-info">
+      <p><strong>Address:</strong> 210 Regent Street, Fredericton</p>
+      <p><strong>Hours:</strong> Mon–Fri 10–6, Sat–Sun 11–4</p>
+      <p class="mt-3">Refill laundry soap, dish soap, grains and more. Bring a container or borrow one.</p>
+      <p class="review-quote mt-3">“I haven't bought a plastic soap bottle in months.”</p>
+    </div>
+    <div id="maple-info">
+      <p><strong>Address:</strong> 67 Carleton Street, Fredericton</p>
+      <p><strong>Hours:</strong> Mon–Fri 9–5, closed weekends</p>
+      <p class="mt-3">Hemming, patching, zippers and tailoring to give clothes a longer life.</p>
+      <p class="review-quote mt-3">“They fixed my favourite jacket and it looks brand new.”</p>
+    </div>
+    <div id="cedar-info">
+      <p><strong>Address:</strong> 19 Prospect Street, Fredericton</p>
+      <p><strong>Hours:</strong> Mon–Fri 7–3, Sat–Sun 8–2</p>
+      <p class="mt-3">Sourdough and rye baked with local flour, sold in reusable cloth bags.</p>
+      <p class="review-quote mt-3">“The sourdough is incredible. Worth the early trip.”</p>
+    </div>
+  </div>
+
+  <div id="shop-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="shop-modal-title">
+    <div class="modal-background"></div>
+    <div class="modal-card">
+      <header class="modal-card-head">
+        <p id="shop-modal-title" class="modal-card-title"></p>
+        <button type="button" class="delete modal-close-btn" aria-label="Close"></button>
+      </header>
+      <section id="shop-modal-body" class="modal-card-body"></section>
+      <footer class="modal-card-foot">
+        <button type="button" class="button modal-close-btn">Close</button>
+      </footer>
+    </div>
+  </div>
+
+  <footer class="footer has-background-success-dark has-text-white">
+    <div class="container">
+      <div class="columns">
+        <div class="column">
+          <p class="title is-5 has-text-white">🌿 Green Fredericton</p>
+          <p>A directory of sustainable local businesses in Fredericton, NB.</p>
+        </div>
+        <div class="column">
+          <p class="title is-6 has-text-white">Pages</p>
+          <ul>
+            <li><a class="has-text-white" href="index.html">Home</a></li>
+            <li><a class="has-text-white" href="shops.html">Shops</a></li>
+            <li><a class="has-text-white" href="about.html">About</a></li>
+            <li><a class="has-text-white" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <p class="title is-6 has-text-white">Contact</p>
+          <p>Fredericton, New Brunswick</p>
+          <p><a class="has-text-white" href="mailto:Pedrogarbelotti2008@gmail.com">Pedrogarbelotti2008@gmail.com</a></p>
+        </div>
+      </div>
+      <p class="has-text-centered is-size-7 mt-4">
+        &copy; 2026 Joseph Trubela &amp; Pedro Garbelotti &amp; Gustavo Quintal — Responsive Web Design project
+      </p>
+    </div>
+  </footer>
+
+  <a id="back-to-top" href="#top" class="button is-success is-rounded" title="Back to top of page">↑ Top</a>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
