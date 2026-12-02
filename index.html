@@ -51,9 +51,26 @@
   <header class="hero is-success">
     <div class="hero-body">
       <div class="container">
-        <h1 class="title is-1">Shop green in Fredericton</h1>
-        <p class="subtitle">Find local businesses that put sustainability first.</p>
-        <a href="shops.html" class="button is-light is-medium">Browse shops</a>
+        <!-- Two columns: words on the left, video on the right.
+             On phones they stack (words first, then the video). -->
+        <div class="columns is-vcentered">
+          <div class="column is-6">
+            <h1 class="title is-1">Shop green in Fredericton</h1>
+            <p class="subtitle">Find local businesses that put sustainability first.</p>
+            <a href="shops.html" class="button is-light is-medium">Browse shops</a>
+          </div>
+          <div class="column is-6">
+            <!-- YouTube video in an inline frame (Chapter 13, Hands-On Practice 13.1).
+                 The settings after the ? tell YouTube to start on its own, muted, and loop.
+                 The link inside is fallback content. -->
+            <div class="gf-video">
+              <iframe src="https://www.youtube.com/embed/zah3iRFT5PE?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=zah3iRFT5PE"
+                      width="560" height="315" title="Drone video of Fredericton, New Brunswick">
+                View the <a href="https://youtu.be/zah3iRFT5PE">Fredericton drone video on YouTube</a>
+              </iframe>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </header>
